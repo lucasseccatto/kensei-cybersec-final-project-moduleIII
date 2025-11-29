@@ -1,0 +1,53 @@
+└─$ gobuster dir -u http://98.95.207.28 -w /usr/share/wordlists/dirb/common.txt -x php,html,txt,old,bkp
+===============================================================
+Gobuster v3.8
+by OJ Reeves (@TheColonial) & Christian Mehlmauer (@firefart)
+===============================================================
+[+] Url:                     http://98.95.207.28
+[+] Method:                  GET
+[+] Threads:                 10
+[+] Wordlist:                /usr/share/wordlists/dirb/common.txt
+[+] Negative Status codes:   404
+[+] User Agent:              gobuster/3.8
+[+] Extensions:              old,bkp,php,html,txt
+[+] Timeout:                 10s
+===============================================================
+Starting gobuster in directory enumeration mode
+===============================================================
+/.hta                 (Status: 403) [Size: 277]
+/.hta.txt             (Status: 403) [Size: 277]
+/.hta.html            (Status: 403) [Size: 277]
+/.hta.bkp             (Status: 403) [Size: 277]
+/.hta.old             (Status: 403) [Size: 277]
+/.hta.php             (Status: 403) [Size: 277]
+/.htaccess            (Status: 403) [Size: 277]
+/.htaccess.php        (Status: 403) [Size: 277]
+/.htaccess.html       (Status: 403) [Size: 277]
+/.htaccess.txt        (Status: 403) [Size: 277]
+/.htaccess.old        (Status: 403) [Size: 277]
+/.htaccess.bkp        (Status: 403) [Size: 277]
+/.htpasswd            (Status: 403) [Size: 277]
+/.htpasswd.txt        (Status: 403) [Size: 277]
+/.htpasswd.html       (Status: 403) [Size: 277]
+/.htpasswd.old        (Status: 403) [Size: 277]
+/.htpasswd.php        (Status: 403) [Size: 277]
+/.htpasswd.bkp        (Status: 403) [Size: 277]
+/about.php            (Status: 200) [Size: 1728]
+/admin.php            (Status: 302) [Size: 0] [--> login.php]
+/admin.php            (Status: 302) [Size: 0] [--> login.php]
+/config               (Status: 301) [Size: 313] [--> http://98.95.207.28/config/]
+/contact.php          (Status: 200) [Size: 2463]
+/dashboard.php        (Status: 302) [Size: 0] [--> login.php]
+/index.php            (Status: 200) [Size: 2081]
+/index.php            (Status: 200) [Size: 2081]
+/login.php            (Status: 200) [Size: 1812]
+/logout.php           (Status: 302) [Size: 0] [--> index.php]
+/panel.php            (Status: 200) [Size: 1196]
+/robots.txt           (Status: 200) [Size: 169]
+/robots.txt           (Status: 200) [Size: 169]
+/server-status        (Status: 403) [Size: 277]
+/services.php         (Status: 200) [Size: 2494]
+Progress: 27678 / 27678 (100.00%)
+===============================================================
+Finished
+===============================================================

@@ -1,0 +1,32 @@
+└─$ nmap -p 21 --script ftp-anon 98.95.207.28
+Starting Nmap 7.95 ( https://nmap.org ) at 2025-11-29 16:18 -03
+Nmap scan report for ec2-98-95-207-28.compute-1.amazonaws.com (98.95.207.28)
+Host is up (0.032s latency).
+
+PORT   STATE SERVICE
+21/tcp open  ftp
+| ftp-anon: Anonymous FTP login allowed (FTP code 230)
+|_Can't get directory listing: PASV IP 172.20.0.20 is not the same as 98.95.207.28
+
+Nmap done: 1 IP address (1 host up) scanned in 1.14 seconds
+                                                                                                                                                                                
+┌──(kali㉿kali)-[~]
+└─$ ftp 98.95.207.28 21
+Connected to 98.95.207.28.
+220 (vsFTPd 3.0.5)
+Name (98.95.207.28:kali): anonymous
+331 Please specify the password.
+Password: 
+230 Login successful.
+Remote system type is UNIX.
+Using binary mode to transfer files.
+ftp> ls -l
+229 Entering Extended Passive Mode (|||21100|)
+150 Here comes the directory listing.
+-rwxr-xr-x    1 1000     1000         1110 Nov 17 14:28 Dockerfile
+drwxr-xr-x    2 1000     1000         4096 Nov 17 14:28 confidential
+drwxr-xr-x    4 0        0            4096 Nov 17 17:55 ftp
+drwxr-xr-x    2 1000     1000         4096 Nov 17 14:28 public
+-rwxr-xr-x    1 1000     1000          135 Nov 17 14:28 users.conf
+-rwxr-xr-x    1 1000     1000          329 Nov 17 14:28 welcome.txt
+226 Directory send OK.

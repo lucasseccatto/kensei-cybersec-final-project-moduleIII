@@ -1,0 +1,18 @@
+- Nikto v2.5.0
+---------------------------------------------------------------------------
++ Target IP:          98.95.207.28
++ Target Hostname:    98.95.207.28
++ Target Port:        80
++ Start Time:         2025-11-29 15:49:56 (GMT-3)
+---------------------------------------------------------------------------
++ Server: Apache/2.4.54 (Debian)
++ /: Retrieved x-powered-by header: PHP/7.4.33.
++ /: The anti-clickjacking X-Frame-Options header is not present. See: https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/X-Frame-Options
++ /: The X-Content-Type-Options header is not set. This could allow the user agent to render the content of the site in a different fashion to the MIME type. See: https://www.netsparker.com/web-vulnerability-scanner/vulnerabilities/missing-content-type-header/
++ /: Cookie PHPSESSID created without the httponly flag. See: https://developer.mozilla.org/en-US/docs/Web/HTTP/Cookies
++ No CGI Directories found (use '-C all' to force check all possible dirs)
++ /config/: Directory indexing found.
++ /robots.txt: Entry '/config/' is returned a non-forbidden or redirect HTTP code (200). See: https://portswigger.net/kb/issues/00600600_robots-txt-file
++ /robots.txt: contains 4 entries which should be manually viewed. See: https://developer.mozilla.org/en-US/docs/Glossary/Robots.txt
++ /: Web Server returns a valid response with junk HTTP methods which may cause false positives.
++ /config/: Configuration information may be available remotely.
